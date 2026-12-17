@@ -136,18 +136,19 @@ OK
 No test failures were reported.
 
 Example of an automated test:
-
+```python
 def test_both_implementations_match(self):
     records = [
         {"student_id": 101, "name": "Rahul"},
         {"student_id": 102, "name": "Priya"},
-       {"student_id": 101, "name": "Rahul"}
+        {"student_id": 101, "name": "Rahul"}
     ]
 
     original_result = remove_duplicates_slow(records)
     optimized_result = remove_duplicates_fast(records)
 
     self.assertEqual(original_result, optimized_result)
+ ```
 
 
 ## 10. Correctness Verification
